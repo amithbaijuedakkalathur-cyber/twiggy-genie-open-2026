@@ -1,0 +1,103 @@
+{
+  "timestamp": "2026-12-27T17:01:59.355Z",
+  "url": "https://twiggy-genie-open-2026.amithbaijuedakkalathur.workers.dev",
+  "homepage": true,
+  "cases": [
+    {
+      "language": "en",
+      "passed": true,
+      "options": [
+        {
+          "name": "Pav Bhaji (Regular)",
+          "price": 92
+        },
+        {
+          "name": "Aloo Paratha (Large)",
+          "price": 341
+        },
+        {
+          "name": "Millet Khichdi (Special)",
+          "price": 270
+        }
+      ],
+      "pairing": false
+    },
+    {
+      "language": "hi-Deva",
+      "passed": true,
+      "options": [
+        {
+          "name": "Pav Bhaji (Regular)",
+          "price": 92
+        },
+        {
+          "name": "Aloo Paratha (Large)",
+          "price": 341
+        },
+        {
+          "name": "Millet Khichdi (Special)",
+          "price": 270
+        }
+      ],
+      "pairing": true
+    },
+    {
+      "language": "hi",
+      "passed": true,
+      "options": [
+        {
+          "name": "Pav Bhaji (Regular)",
+          "price": 92
+        },
+        {
+          "name": "Aloo Paratha (Large)",
+          "price": 341
+        },
+        {
+          "name": "Millet Khichdi (Special)",
+          "price": 270
+        }
+      ],
+      "pairing": false
+    },
+    {
+      "language": "ml",
+      "passed": true,
+      "options": [
+        {
+          "name": "Pav Bhaji (Regular)",
+          "price": 92
+        },
+        {
+          "name": "Aloo Paratha (Large)",
+          "price": 341
+        },
+        {
+          "name": "Millet Khichdi (Special)",
+          "price": 270
+        }
+      ],
+      "pairing": true
+    },
+    {
+      "language": "manglish",
+      "passed": true,
+      "options": [
+        {
+          "name": "Pav Bhaji (Regular)",
+          "price": 92
+        },
+        {
+          "name": "Aloo Paratha (Large)",
+          "price": 341
+        },
+        {
+          "name": "Millet Khichdi (Special)",
+          "price": 270
+        }
+      ],
+      "pairing": false
+    }
+  ],
+  "mcp": true
+}

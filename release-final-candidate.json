@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-27",
+  "status": "locally-verified-awaiting-publication-approval",
+  "current_live_homepage_http_status": 200,
+  "current_live_homepage_sha256": "ef14718443f7ec046f4aacb464680c693e2db3fbf76252494dae337504f188eb",
+  "base_worker_sha256": "26c525f756dff575e859dae6677187511f6bab9742d06ba8aaa3a2c482929706",
+  "candidate_worker_sha256": "0a31a88eac26a345d0014cf62ea7d54e4d81b23abc2da796580ef3d2a8405bb0",
+  "candidate_homepage_sha256": "621f67281febe94d270ea1cd48572d9d5e30f3af3928e73b50b2a97973a0a821",
+  "checks": {
+    "typecheck": "passed",
+    "build": "passed",
+    "automated_tests": {"passed": 101, "total": 101},
+    "intent_eval": {"successful": 35, "total": 40, "constraint_violations_detected": 0},
+    "checkout_eval": {"successful": 17, "attempted": 17, "replay_rejected_for_every_checkout": true},
+    "dialogue": {"passed": 46, "total": 46},
+    "multilingual_dialogue": {"passed": 77, "total": 77},
+    "multi_turn": {"passed": 12, "total": 12},
+    "photo_mapping": {"mapped_dishes": 3000, "dish_families": 46},
+    "common_secret_pattern_scan": "no candidates in source or existing commit history"
+  },
+  "limitations": ["Candidate is not deployed", "Latest evals use the local rules fallback; historical model/live reports are separate", "Real device/Indian-accent speech and browser usability still require customer review", "No public repository yet", "Simulated delivery only"]
+}

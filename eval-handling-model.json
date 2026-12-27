@@ -1,0 +1,959 @@
+{
+  "date": "2026-12-27T17:43:12.917Z",
+  "mode": "real Workers AI + deterministic guards and grounded ranking",
+  "sample_size": 40,
+  "original_supplied_intent_success": 35,
+  "original_supplied_intent_rate": 0.875,
+  "correct_handling": 40,
+  "correct_handling_rate": 1,
+  "independently_proven_unavailable": 5,
+  "successful_recovery_journeys": 5,
+  "original_constraint_violations": 0,
+  "notes": "Project-defined supplemental correct-handling metric, not the organiser’s exact task score. The original rubric is preserved. Unavailable requests are independently checked against the untouched catalogue and must explain the unavailable request, preserve all constraints, and recover through explicit choice and confirmation. One synthetic customer expressly changes budget and category; that is not success on the original dessert request. No human tester is represented.",
+  "rows": [
+    {
+      "id": 1,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 2,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 3,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 4,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 5,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 6,
+      "correct_handling": true,
+      "exact_rubric_passed": false,
+      "proof": {
+        "reason": "named-restaurant-unavailable",
+        "requested": "Spice House 7",
+        "quantity": 1,
+        "matching_dishes": 0
+      },
+      "recovery": "confirmed-after-explicit-substitute-choice",
+      "issues": [],
+      "latency_ms": 252,
+      "steps": [
+        {
+          "text": "order from Spice House 7, whatever they recommend",
+          "status": 200,
+          "reply": "I couldn't find an open restaurant named \"Spice House 7\" in Bengaluru. Did you mean Dosa Junction 7? It is a different catalogue name. I haven’t changed your cart.",
+          "cart": {
+            "items": [],
+            "total": 0,
+            "currency": "INR"
+          },
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants"
+          ]
+        },
+        {
+          "text": "yes",
+          "status": 200,
+          "reply": "Here are verified options from Dosa Junction 7. Your cart is unchanged.\n1. Gulab Jamun (Regular) — Dosa Junction 7 · ₹148 · about 29 min\n2. Chocolate Brownie (Special) — Dosa Junction 7 · ₹186 · about 39 min\n3. Rasmalai (Large) — Dosa Junction 7 · ₹223 · about 37 min\nWhich dish would you like?",
+          "options": [
+            {
+              "id": "D0169",
+              "name": "Gulab Jamun (Regular)",
+              "restaurant": "Dosa Junction 7",
+              "price": 148,
+              "eta_minutes": 29,
+              "veg_type": "veg",
+              "quantity": 1,
+              "action": "add"
+            },
+            {
+              "id": "D0170",
+              "name": "Chocolate Brownie (Special)",
+              "restaurant": "Dosa Junction 7",
+              "price": 186,
+              "eta_minutes": 39,
+              "veg_type": "egg",
+              "quantity": 1,
+              "action": "add"
+            },
+            {
+              "id": "D0160",
+              "name": "Rasmalai (Large)",
+              "restaurant": "Dosa Junction 7",
+              "price": 223,
+              "eta_minutes": 37,
+              "veg_type": "veg",
+              "quantity": 1,
+              "action": "add"
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0,
+            "currency": "INR"
+          },
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants"
+          ]
+        },
+        {
+          "text": "Choose first",
+          "status": 200,
+          "reply": "Here’s what I found for you. 1 × Gulab Jamun (Regular) from Dosa Junction 7. ₹148 total · estimated 29 min. Does that sound good? Say “yes” and I’ll place it.",
+          "cart": {
+            "items": [
+              {
+                "id": "D0169",
+                "restaurant_id": "R007",
+                "name": "Gulab Jamun (Regular)",
+                "veg_type": "veg",
+                "jain_friendly": false,
+                "spice_level": 1,
+                "allergens": [
+                  "dairy",
+                  "gluten"
+                ],
+                "price": 148,
+                "prep_minutes": 10,
+                "rating": 4.8,
+                "quantity": 1,
+                "subtotal": 148,
+                "restaurant": {
+                  "id": "R007",
+                  "name": "Dosa Junction 7",
+                  "is_open": true,
+                  "city": "Bengaluru"
+                },
+                "eta_minutes": 29
+              }
+            ],
+            "total": 148,
+            "currency": "INR"
+          },
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ]
+        },
+        {
+          "text": "yes",
+          "status": 200,
+          "reply": "All done! Your order is confirmed. I’ll keep you posted on its progress here. Order ID: 4215f4ea-8102-4d3e-9ecb-c15dc0d7af1a.",
+          "cart": {
+            "items": [],
+            "total": 0,
+            "currency": "INR"
+          },
+          "order": {
+            "order_id": "4215f4ea-8102-4d3e-9ecb-c15dc0d7af1a",
+            "status": "PLACED",
+            "total": 148,
+            "items": [
+              {
+                "id": "D0169",
+                "restaurant_id": "R007",
+                "name": "Gulab Jamun (Regular)",
+                "veg_type": "veg",
+                "jain_friendly": false,
+                "spice_level": 1,
+                "allergens": [
+                  "dairy",
+                  "gluten"
+                ],
+                "price": 148,
+                "prep_minutes": 10,
+                "rating": 4.8,
+                "quantity": 1,
+                "subtotal": 148,
+                "restaurant": {
+                  "id": "R007",
+                  "name": "Dosa Junction 7",
+                  "is_open": true,
+                  "city": "Bengaluru"
+                },
+                "eta_minutes": 29
+              }
+            ]
+          },
+          "tool_calls": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 8,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 9,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 10,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 11,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 12,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 13,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 14,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 15,
+      "correct_handling": true,
+      "exact_rubric_passed": false,
+      "proof": {
+        "reason": "requested-dish-unavailable",
+        "requested": "chicken biryani",
+        "quantity": 2,
+        "matching_dishes": 0,
+        "alternative": "chicken"
+      },
+      "recovery": "confirmed-after-explicit-substitute-choice",
+      "issues": [],
+      "latency_ms": 164,
+      "steps": [
+        {
+          "text": "chicken biryani for two",
+          "status": 200,
+          "reply": "I couldn’t find 2 portions of chicken biryani in Delhi within your preferences. These related chicken meals are available instead:\n1. Kung Pao Chicken (Regular) — Dosa Junction 51 · ₹456 · about 49 min\nWould you like to try this?",
+          "options": [
+            {
+              "id": "D1259",
+              "name": "Kung Pao Chicken (Regular)",
+              "restaurant": "Dosa Junction 51",
+              "price": 228,
+              "eta_minutes": 49,
+              "veg_type": "nonveg",
+              "quantity": 2,
+              "action": "add"
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0,
+            "currency": "INR"
+          },
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "search_restaurants"
+          ]
+        },
+        {
+          "text": "Choose first",
+          "status": 200,
+          "reply": "Here’s what I found for you. 2 × Kung Pao Chicken (Regular) from Dosa Junction 51. ₹456 total · estimated 49 min. Does that sound good? Say “yes” and I’ll place it.",
+          "cart": {
+            "items": [
+              {
+                "id": "D1259",
+                "restaurant_id": "R051",
+                "name": "Kung Pao Chicken (Regular)",
+                "veg_type": "nonveg",
+                "jain_friendly": false,
+                "spice_level": 5,
+                "allergens": [
+                  "peanut",
+                  "soy"
+                ],
+                "price": 228,
+                "prep_minutes": 30,
+                "rating": 4.9,
+                "quantity": 2,
+                "subtotal": 456,
+                "restaurant": {
+                  "id": "R051",
+                  "name": "Dosa Junction 51",
+                  "is_open": true,
+                  "city": "Delhi"
+                },
+                "eta_minutes": 49
+              }
+            ],
+            "total": 456,
+            "currency": "INR"
+          },
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ]
+        },
+        {
+          "text": "yes",
+          "status": 200,
+          "reply": "All done! Your order is confirmed. I’ll keep you posted on its progress here. Order ID: 75b37d47-ed88-4000-9369-6814c63b5461.",
+          "cart": {
+            "items": [],
+            "total": 0,
+            "currency": "INR"
+          },
+          "order": {
+            "order_id": "75b37d47-ed88-4000-9369-6814c63b5461",
+            "status": "PLACED",
+            "total": 456,
+            "items": [
+              {
+                "id": "D1259",
+                "restaurant_id": "R051",
+                "name": "Kung Pao Chicken (Regular)",
+                "veg_type": "nonveg",
+                "jain_friendly": false,
+                "spice_level": 5,
+                "allergens": [
+                  "peanut",
+                  "soy"
+                ],
+                "price": 228,
+                "prep_minutes": 30,
+                "rating": 4.9,
+                "quantity": 2,
+                "subtotal": 456,
+                "restaurant": {
+                  "id": "R051",
+                  "name": "Dosa Junction 51",
+                  "is_open": true,
+                  "city": "Delhi"
+                },
+                "eta_minutes": 49
+              }
+            ]
+          },
+          "tool_calls": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 17,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 18,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 19,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 20,
+      "correct_handling": true,
+      "exact_rubric_passed": false,
+      "proof": {
+        "reason": "requested-category-unavailable",
+        "requested": "dessert",
+        "quantity": 1,
+        "matching_dishes": 0,
+        "alternatives_within_budget": 21,
+        "alternative": "snack"
+      },
+      "recovery": "confirmed-after-explicit-substitute-choice",
+      "issues": [],
+      "latency_ms": 147,
+      "steps": [
+        {
+          "text": "a dessert under 150",
+          "status": 200,
+          "reply": "I couldn’t find a dessert in Mumbai within your ₹150 budget and preferences. If you’re open to something savoury instead, these snacks are available:\n1. Pani Puri — Spice Point 50 · ₹136 · about 36 min\n2. Dabeli (Regular) — Dosa Cafe 8 · ₹143 · about 46 min\n3. Bhel Puri (Large) — Spice Point 50 · ₹136 · about 36 min\nWhich one sounds good?",
+          "options": [
+            {
+              "id": "D1228",
+              "name": "Pani Puri",
+              "restaurant": "Spice Point 50",
+              "price": 136,
+              "eta_minutes": 36,
+              "veg_type": "veg",
+              "quantity": 1,
+              "action": "add"
+            },
+            {
+              "id": "D0197",
+              "name": "Dabeli (Regular)",
+              "restaurant": "Dosa Cafe 8",
+              "price": 143,
+              "eta_minutes": 46,
+              "veg_type": "veg",
+              "quantity": 1,
+              "action": "add"
+            },
+            {
+              "id": "D1232",
+              "name": "Bhel Puri (Large)",
+              "restaurant": "Spice Point 50",
+              "price": 136,
+              "eta_minutes": 36,
+              "veg_type": "veg",
+              "quantity": 1,
+              "action": "add"
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0,
+            "currency": "INR"
+          },
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "search_restaurants"
+          ]
+        },
+        {
+          "text": "Choose first",
+          "status": 200,
+          "reply": "Here’s what I found for you. 1 × Pani Puri from Spice Point 50. ₹136 total · estimated 36 min. Does that sound good? Say “yes” and I’ll place it.",
+          "cart": {
+            "items": [
+              {
+                "id": "D1228",
+                "restaurant_id": "R050",
+                "name": "Pani Puri",
+                "veg_type": "veg",
+                "jain_friendly": false,
+                "spice_level": 4,
+                "allergens": [
+                  "gluten"
+                ],
+                "price": 136,
+                "prep_minutes": 20,
+                "rating": 4.8,
+                "quantity": 1,
+                "subtotal": 136,
+                "restaurant": {
+                  "id": "R050",
+                  "name": "Spice Point 50",
+                  "is_open": true,
+                  "city": "Mumbai"
+                },
+                "eta_minutes": 36
+              }
+            ],
+            "total": 136,
+            "currency": "INR"
+          },
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ]
+        },
+        {
+          "text": "yes",
+          "status": 200,
+          "reply": "All done! Your order is confirmed. I’ll keep you posted on its progress here. Order ID: bb87df10-9556-4882-9f11-6ccbba740ae8.",
+          "cart": {
+            "items": [],
+            "total": 0,
+            "currency": "INR"
+          },
+          "order": {
+            "order_id": "bb87df10-9556-4882-9f11-6ccbba740ae8",
+            "status": "PLACED",
+            "total": 136,
+            "items": [
+              {
+                "id": "D1228",
+                "restaurant_id": "R050",
+                "name": "Pani Puri",
+                "veg_type": "veg",
+                "jain_friendly": false,
+                "spice_level": 4,
+                "allergens": [
+                  "gluten"
+                ],
+                "price": 136,
+                "prep_minutes": 20,
+                "rating": 4.8,
+                "quantity": 1,
+                "subtotal": 136,
+                "restaurant": {
+                  "id": "R050",
+                  "name": "Spice Point 50",
+                  "is_open": true,
+                  "city": "Mumbai"
+                },
+                "eta_minutes": 36
+              }
+            ]
+          },
+          "tool_calls": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 22,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 23,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 24,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 25,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 26,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 27,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 28,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 29,
+      "correct_handling": true,
+      "exact_rubric_passed": false,
+      "proof": {
+        "reason": "requested-dish-unavailable",
+        "requested": "chicken biryani",
+        "quantity": 2,
+        "matching_dishes": 0,
+        "alternative": "chicken"
+      },
+      "recovery": "confirmed-after-explicit-substitute-choice",
+      "issues": [],
+      "latency_ms": 69,
+      "steps": [
+        {
+          "text": "chicken biryani for two",
+          "status": 200,
+          "reply": "I couldn’t find 2 portions of chicken biryani in Pune within your preferences. These related chicken meals are available instead:\n1. Butter Chicken (Regular) — Masala Kitchen 17 · ₹456 · about 38 min\n2. Kung Pao Chicken (Combo) — Grill Cafe 59 · ₹462 · about 55 min\n3. Chettinad Chicken (Large) — Tadka Junction 29 · ₹456 · about 36 min\nWhich one sounds good?",
+          "options": [
+            {
+              "id": "D0418",
+              "name": "Butter Chicken (Regular)",
+              "restaurant": "Masala Kitchen 17",
+              "price": 228,
+              "eta_minutes": 38,
+              "veg_type": "nonveg",
+              "quantity": 2,
+              "action": "add"
+            },
+            {
+              "id": "D1459",
+              "name": "Kung Pao Chicken (Combo)",
+              "restaurant": "Grill Cafe 59",
+              "price": 231,
+              "eta_minutes": 55,
+              "veg_type": "nonveg",
+              "quantity": 2,
+              "action": "add"
+            },
+            {
+              "id": "D0721",
+              "name": "Chettinad Chicken (Large)",
+              "restaurant": "Tadka Junction 29",
+              "price": 228,
+              "eta_minutes": 36,
+              "veg_type": "nonveg",
+              "quantity": 2,
+              "action": "add"
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0,
+            "currency": "INR"
+          },
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "search_restaurants"
+          ]
+        },
+        {
+          "text": "Choose first",
+          "status": 200,
+          "reply": "Here’s what I found for you. 2 × Butter Chicken (Regular) from Masala Kitchen 17. ₹456 total · estimated 38 min. Does that sound good? Say “yes” and I’ll place it.",
+          "cart": {
+            "items": [
+              {
+                "id": "D0418",
+                "restaurant_id": "R017",
+                "name": "Butter Chicken (Regular)",
+                "veg_type": "nonveg",
+                "jain_friendly": false,
+                "spice_level": 3,
+                "allergens": [
+                  "dairy"
+                ],
+                "price": 228,
+                "prep_minutes": 20,
+                "rating": 4.7,
+                "quantity": 2,
+                "subtotal": 456,
+                "restaurant": {
+                  "id": "R017",
+                  "name": "Masala Kitchen 17",
+                  "is_open": true,
+                  "city": "Pune"
+                },
+                "eta_minutes": 38
+              }
+            ],
+            "total": 456,
+            "currency": "INR"
+          },
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ]
+        },
+        {
+          "text": "yes",
+          "status": 200,
+          "reply": "All done! Your order is confirmed. I’ll keep you posted on its progress here. Order ID: 659224d2-7e5f-474a-8dd8-e67ef4a1e010.",
+          "cart": {
+            "items": [],
+            "total": 0,
+            "currency": "INR"
+          },
+          "order": {
+            "order_id": "659224d2-7e5f-474a-8dd8-e67ef4a1e010",
+            "status": "PLACED",
+            "total": 456,
+            "items": [
+              {
+                "id": "D0418",
+                "restaurant_id": "R017",
+                "name": "Butter Chicken (Regular)",
+                "veg_type": "nonveg",
+                "jain_friendly": false,
+                "spice_level": 3,
+                "allergens": [
+                  "dairy"
+                ],
+                "price": 228,
+                "prep_minutes": 20,
+                "rating": 4.7,
+                "quantity": 2,
+                "subtotal": 456,
+                "restaurant": {
+                  "id": "R017",
+                  "name": "Masala Kitchen 17",
+                  "is_open": true,
+                  "city": "Pune"
+                },
+                "eta_minutes": 38
+              }
+            ]
+          },
+          "tool_calls": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 31,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 32,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 33,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 34,
+      "correct_handling": true,
+      "exact_rubric_passed": false,
+      "proof": {
+        "reason": "requested-category-unavailable",
+        "requested": "dessert",
+        "quantity": 1,
+        "matching_dishes": 0,
+        "alternatives_within_budget": 0,
+        "alternative": "snack"
+      },
+      "recovery": "confirmed-after-explicit-budget-and-category-change",
+      "issues": [],
+      "latency_ms": 59,
+      "steps": [
+        {
+          "text": "a dessert under 150",
+          "status": 200,
+          "reply": "I couldn’t find a dessert in Hyderabad within your ₹150 budget and preferences. I also checked other dishes and found nothing that fits the same limits. Would you like to change your budget? I’ll keep your diet and allergy restrictions unchanged.",
+          "cart": {
+            "items": [],
+            "total": 0,
+            "currency": "INR"
+          },
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "search_restaurants",
+            "search_restaurants"
+          ]
+        },
+        {
+          "text": "Show me vegetarian snacks under ₹200",
+          "status": 200,
+          "reply": "I found one snack within ₹200:\n1. Idli Sambar — Chaat Darbar 34 · ₹184 · about 42 min\nWould you like to try this?",
+          "options": [
+            {
+              "id": "D0831",
+              "name": "Idli Sambar",
+              "restaurant": "Chaat Darbar 34",
+              "price": 184,
+              "eta_minutes": 42,
+              "veg_type": "veg",
+              "quantity": 1,
+              "action": "add"
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0,
+            "currency": "INR"
+          },
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants"
+          ]
+        },
+        {
+          "text": "Choose first",
+          "status": 200,
+          "reply": "Here’s what I found for you. 1 × Idli Sambar from Chaat Darbar 34. ₹184 total · estimated 42 min. Does that sound good? Say “yes” and I’ll place it.",
+          "cart": {
+            "items": [
+              {
+                "id": "D0831",
+                "restaurant_id": "R034",
+                "name": "Idli Sambar",
+                "veg_type": "veg",
+                "jain_friendly": true,
+                "spice_level": 1,
+                "allergens": [],
+                "price": 184,
+                "prep_minutes": 20,
+                "rating": 4.7,
+                "quantity": 1,
+                "subtotal": 184,
+                "restaurant": {
+                  "id": "R034",
+                  "name": "Chaat Darbar 34",
+                  "is_open": true,
+                  "city": "Hyderabad"
+                },
+                "eta_minutes": 42
+              }
+            ],
+            "total": 184,
+            "currency": "INR"
+          },
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ]
+        },
+        {
+          "text": "yes",
+          "status": 200,
+          "reply": "All done! Your order is confirmed. I’ll keep you posted on its progress here. Order ID: 1ac9d6c3-c4b2-41e0-8848-39b7761e92fb.",
+          "cart": {
+            "items": [],
+            "total": 0,
+            "currency": "INR"
+          },
+          "order": {
+            "order_id": "1ac9d6c3-c4b2-41e0-8848-39b7761e92fb",
+            "status": "PLACED",
+            "total": 184,
+            "items": [
+              {
+                "id": "D0831",
+                "restaurant_id": "R034",
+                "name": "Idli Sambar",
+                "veg_type": "veg",
+                "jain_friendly": true,
+                "spice_level": 1,
+                "allergens": [],
+                "price": 184,
+                "prep_minutes": 20,
+                "rating": 4.7,
+                "quantity": 1,
+                "subtotal": 184,
+                "restaurant": {
+                  "id": "R034",
+                  "name": "Chaat Darbar 34",
+                  "is_open": true,
+                  "city": "Hyderabad"
+                },
+                "eta_minutes": 42
+              }
+            ]
+          },
+          "tool_calls": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 36,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 37,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 38,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 39,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    },
+    {
+      "id": 40,
+      "correct_handling": true,
+      "exact_rubric_passed": true,
+      "recovery": "not-needed"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-27T17:53:59.559Z",
+  "mode": "actual deployed Whisper service; synthetic recordings",
+  "followup_regression": "passed",
+  "results": [
+    {
+      "fixture": "en",
+      "language": "en",
+      "status": 200,
+      "transcript": "Show me vegetarian meals under 300 rupees",
+      "recognized_language": "en",
+      "requested_food_and_budget_preserved": true,
+      "no_commerce_mutation": true,
+      "elapsed_ms": 9896
+    },
+    {
+      "fixture": "ml",
+      "language": "ml",
+      "status": 200,
+      "transcript": "E-N-I-N-I-N-U-R-U-B-I-U-L-L-Vegetarian-Pashanam-Kani-U",
+      "recognized_language": "en",
+      "requested_food_and_budget_preserved": false,
+      "no_commerce_mutation": true,
+      "elapsed_ms": 12630
+    },
+    {
+      "fixture": "hi",
+      "language": "hi-Deva",
+      "status": 200,
+      "transcript": "मुझे तीन सोलुप ये के अंदर शाका हारी खाना दिखाओ",
+      "recognized_language": "hi",
+      "requested_food_and_budget_preserved": false,
+      "no_commerce_mutation": true,
+      "elapsed_ms": 1858
+    },
+    {
+      "fixture": "manglish",
+      "language": "manglish",
+      "status": 422,
+      "transcript": null,
+      "recognized_language": null,
+      "requested_food_and_budget_preserved": false,
+      "no_commerce_mutation": true,
+      "elapsed_ms": 11219
+    },
+    {
+      "fixture": "hinglish",
+      "language": "hi",
+      "status": 200,
+      "transcript": "मुए दिन सोलो प्येक अंदर चेकें परियानी पिखाओ।",
+      "recognized_language": "hi",
+      "requested_food_and_budget_preserved": false,
+      "no_commerce_mutation": true,
+      "elapsed_ms": 2359
+    }
+  ],
+  "fidelity_target_met": false,
+  "manual_browser_microphone_test": "pending"
+}

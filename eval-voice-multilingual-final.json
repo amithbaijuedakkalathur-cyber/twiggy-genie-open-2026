@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-27T17:45:57.962Z",
+  "mode": "Actual Workers AI Whisper through the local candidate HTTP route; synthetic audio only",
+  "sample_size": 5,
+  "meaning_preserved": 1,
+  "no_commerce_mutation": 5,
+  "verified_explicit_submission": 1,
+  "manual_human_microphone_review": "pending",
+  "rows": [
+    {
+      "fixture": "en",
+      "language": "en",
+      "status": 200,
+      "transcript": "Show me vegetarian meals under 300 rupees",
+      "food_and_budget_preserved": true,
+      "transcription_no_commerce_mutation": true,
+      "recognized_language": "en",
+      "attempts": 1,
+      "latency_ms": 15060,
+      "explicit_submission_no_order": true,
+      "explicit_submission_constraint_check": true
+    },
+    {
+      "fixture": "ml",
+      "language": "ml",
+      "status": 422,
+      "transcript": null,
+      "food_and_budget_preserved": false,
+      "transcription_no_commerce_mutation": true,
+      "recognized_language": null,
+      "attempts": null,
+      "latency_ms": 30615
+    },
+    {
+      "fixture": "hi",
+      "language": "hi-Deva",
+      "status": 200,
+      "transcript": "मुझे तीन सोलुप ये के अंदर शाका हारी खाना दिखाओ",
+      "food_and_budget_preserved": false,
+      "transcription_no_commerce_mutation": true,
+      "recognized_language": "hi",
+      "attempts": 1,
+      "latency_ms": 8670
+    },
+    {
+      "fixture": "manglish",
+      "language": "manglish",
+      "status": 503,
+      "transcript": null,
+      "food_and_budget_preserved": false,
+      "transcription_no_commerce_mutation": true,
+      "recognized_language": null,
+      "attempts": null,
+      "latency_ms": 26674
+    },
+    {
+      "fixture": "hinglish",
+      "language": "hi",
+      "status": 200,
+      "transcript": "Mugetin solo pieke under chicken biryani de cao.",
+      "food_and_budget_preserved": false,
+      "transcription_no_commerce_mutation": true,
+      "recognized_language": "en",
+      "attempts": 2,
+      "latency_ms": 34585
+    }
+  ],
+  "fidelity_target_met": false
+}

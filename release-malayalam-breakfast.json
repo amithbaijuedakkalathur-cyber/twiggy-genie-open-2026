@@ -1,0 +1,31 @@
+{
+  "status": "local-candidate-not-deployed",
+  "base_worker_sha256": "2e33fa11ad3686285d6f5202f299b223f2e143fc1401348fe844a0835d1035de",
+  "worker_sha256": "f9e44e81be4f680a7af26cac7248271bb89a42efc5d150d14caf557a244bbdc1",
+  "html_sha256": "fd62315ef9b02bbaba5e314f332979431e18c9268d9d57f4c2fae4ff8608d3aa",
+  "tests": {
+    "passed": 78,
+    "failed": 0
+  },
+  "typecheck": "pass",
+  "build": "pass",
+  "local_evals": {
+    "sample_intents": {
+      "passed": 35,
+      "total": 40,
+      "violations": 0
+    },
+    "dialogue": {
+      "passed": 46,
+      "total": 46
+    },
+    "multilingual": {
+      "passed": 77,
+      "total": 77
+    },
+    "conversations": {
+      "passed": 12,
+      "total": 12
+    }
+  }
+}

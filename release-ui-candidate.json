@@ -1,0 +1,34 @@
+{
+  "status": "deployed-verified",
+  "base_worker_sha256": "98c6cb6558cc1f7cab602cd85de7480db063e0fed915f7e047d087baa8e492e5",
+  "candidate_worker_sha256": "2e33fa11ad3686285d6f5202f299b223f2e143fc1401348fe844a0835d1035de",
+  "candidate_html_sha256": "e1a4ab48ef1636384c2565ee127247ed9bfe7ff170a20b5c4a0f6572fe0c9209",
+  "typecheck": "pass",
+  "build": "pass",
+  "automated_tests": {
+    "passed": 72,
+    "failed": 0
+  },
+  "visual_manual_tests": "not performed; user will review",
+  "frontend_changes": [
+    "responsive discovery and navigation",
+    "catalogue sorting and dish labels",
+    "chat and tool trace layout",
+    "cart feedback",
+    "account forms",
+    "confirmation countdown",
+    "order timeline"
+  ],
+  "live_url": "https://twiggy-genie-open-2026.amithbaijuedakkalathur.workers.dev/",
+  "deployment_id": "c3ff64f6-48be-4de0-be78-4fc8e6fa01a5",
+  "version_id": "2f894328-a847-467d-8497-c30bac135734",
+  "deployed_at_utc": "2026-12-27T14:22:53.794059Z",
+  "traffic_percentage": 100,
+  "live_checks": {
+    "homepage_exact_build": "pass",
+    "eval_token_and_profile": "pass",
+    "remote_mcp_sdk_8_tools_and_filtered_catalogue": "pass",
+    "genie_streaming_nonveg_under_200": "pass",
+    "temporary_transfer_removed": true
+  }
+}

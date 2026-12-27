@@ -1,0 +1,32 @@
+{
+  "release": "Phase 5 voice and multilingual interaction",
+  "deployed_at_utc": "2026-12-27T10:59:26.499032Z",
+  "worker_version": "6fad40fb-c5be-418c-87ee-efb300cf65d6",
+  "production_traffic_percent": 100,
+  "built_worker_sha256": "6d1d817d1e18f60fa694360ff73c9fe1e0639b98b66d65fa4d56818cd47990f1",
+  "live_html_sha256": "d207d2308af8d11188daede965574bafba01b209efc94e647ae15feda123954a",
+  "html_matches_build": true,
+  "local_tests_passed": 60,
+  "conversation_audit_turns_passed": 123,
+  "sample_intents_passed": 35,
+  "sample_intents_total": 40,
+  "detected_constraint_violations": 0,
+  "live_phase5_voice_language_smoke": "passed",
+  "manual_device_review": "pending",
+  "public_repository_and_assessment_submission": "not performed",
+  "live_core_smoke": "passed",
+  "live_core_smoke_verified": [
+    "signup",
+    "login",
+    "profile",
+    "catalogue",
+    "multi-turn chat",
+    "account isolation",
+    "explicit confirmation",
+    "tracking SSE",
+    "persisted conversation",
+    "preference memory",
+    "official MCP SDK, all eight tools, authentication, search, cart, preview, place and replay rejection",
+    "logout revocation"
+  ]
+}

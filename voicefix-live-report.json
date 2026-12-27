@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-27T11:33:23.528Z",
+  "mode": "actual deployed Whisper service; synthetic recordings",
+  "followup_regression": "passed",
+  "results": [
+    {
+      "fixture": "en",
+      "language": "en",
+      "status": 200,
+      "transcript": "Show me vegetarian meals under 300 rupees",
+      "recognized_language": "en",
+      "requested_food_and_budget_preserved": true,
+      "no_commerce_mutation": true,
+      "elapsed_ms": 2441
+    },
+    {
+      "fixture": "ml",
+      "language": "ml",
+      "status": 422,
+      "transcript": null,
+      "recognized_language": null,
+      "requested_food_and_budget_preserved": false,
+      "no_commerce_mutation": true,
+      "elapsed_ms": 17755
+    },
+    {
+      "fixture": "hi",
+      "language": "hi-Deva",
+      "status": 200,
+      "transcript": "मुझे तीन सोलुप ये के अंदर शाका हारी खाना दिखाओ",
+      "recognized_language": "hi",
+      "requested_food_and_budget_preserved": false,
+      "no_commerce_mutation": true,
+      "elapsed_ms": 7978
+    },
+    {
+      "fixture": "manglish",
+      "language": "manglish",
+      "status": 422,
+      "transcript": null,
+      "recognized_language": null,
+      "requested_food_and_budget_preserved": false,
+      "no_commerce_mutation": true,
+      "elapsed_ms": 26588
+    },
+    {
+      "fixture": "hinglish",
+      "language": "hi",
+      "status": 200,
+      "transcript": "मुए तीन सोलो प्येक अंडर चेक नपिरान इपकाओ",
+      "recognized_language": "hi",
+      "requested_food_and_budget_preserved": false,
+      "no_commerce_mutation": true,
+      "elapsed_ms": 9561
+    }
+  ],
+  "manual_browser_microphone_test": "pending"
+}

@@ -1,0 +1,24 @@
+{
+  "release": "Follow-up and multilingual voice repair",
+  "deployed_at_utc": "2026-12-27T11:31:26.734484Z",
+  "worker_version": "64708667-705c-4afb-97ea-1171fcb29d79",
+  "production_traffic_percent": 100,
+  "live_worker_sha256": "98c6cb6558cc1f7cab602cd85de7480db063e0fed915f7e047d087baa8e492e5",
+  "live_html_sha256": "a1706219234d9580386d45ae150208afa2ba66347a3dba9eeff0b1503e0fc4d6",
+  "source_and_html_match_build": true,
+  "local_tests_passed": 68,
+  "rules_sample_intents_passed": 35,
+  "rules_sample_intents_total": 40,
+  "rules_conversation_audit_turns_passed": 123,
+  "rules_multiturn_steps_passed": 12,
+  "detected_constraint_violations": 0,
+  "live_catalogue_health": {
+    "restaurants": 120,
+    "dishes": 3000
+  },
+  "live_voice_report": "voicefix-live-report.json",
+  "synthetic_transcript_food_and_budget_preserved": "English only; Hindi/Hinglish imperfect; Malayalam/Manglish safely rejected",
+  "browser_microphone_actual_device_test": "pending",
+  "database_and_ai_bindings_unchanged": true,
+  "public_repo_or_submission": "not performed"
+}

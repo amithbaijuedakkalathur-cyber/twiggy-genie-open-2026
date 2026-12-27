@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-26T14:30:08.951Z",
+  "mode": "real Workers AI",
+  "sample_size": 1,
+  "task_success": 0,
+  "task_success_rate": 0,
+  "constraint_violations": 0,
+  "average_tool_calls": 1,
+  "average_latency_ms": 28,
+  "model_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "llm_cost_usd": 0,
+  "notes": "Real Cloudflare Workers AI inference through the app HTTP routes. Cost estimated at model unit rates before free allocation; latency includes inference and transport. Subjective meal fit is not measured.",
+  "rows": [
+    {
+      "id": 6,
+      "success": false,
+      "violations": 0,
+      "tool_calls": 1,
+      "latency_ms": 28,
+      "model_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0,
+      "outcome": "I couldn't find an open restaurant named \"Spice House 7\" in Bengaluru. Would you like to choose another restaurant?"
+    }
+  ]
+}

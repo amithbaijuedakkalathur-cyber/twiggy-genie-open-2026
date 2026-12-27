@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-27T17:53:30.897Z",
+  "mode": "approved deployed Worker via HTTPS, synthetic accounts and text only",
+  "health": {
+    "ok": true,
+    "restaurants": 120,
+    "dishes": 3000
+  },
+  "recovery_checks": 5,
+  "localized_checks": 4,
+  "human_device_and_microphone_review": "pending",
+  "rows": [
+    {
+      "intent": 6,
+      "status": "passed",
+      "proof": {
+        "reason": "named-restaurant-unavailable",
+        "requested": "Spice House 7",
+        "quantity": 1,
+        "matching_dishes": 0
+      },
+      "steps": [
+        {
+          "text": "order from Spice House 7, whatever they recommend",
+          "reply": "I couldn't find an open restaurant named \"Spice House 7\" in Bengaluru. Did you mean Dosa Junction 7? It is a different catalogue name. I haven’t changed your cart.",
+          "cart_total": 0,
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants"
+          ]
+        },
+        {
+          "text": "yes",
+          "reply": "Here are verified options from Dosa Junction 7. Your cart is unchanged.\n1. Gulab Jamun (Regular) — Dosa Junction 7 · ₹148 · about 29 min\n2. Chocolate Brownie (Special) — Dosa Junction 7 · ₹186 · about 39 min\n3. Rasmalai (Large) — Dosa Junction 7 · ₹223 · about 37 min\nWhich dish would you like?",
+          "options": [
+            {
+              "id": "D0169",
+              "name": "Gulab Jamun (Regular)",
+              "restaurant": "Dosa Junction 7",
+              "price": 148,
+              "eta_minutes": 29,
+              "veg_type": "veg",
+              "quantity": 1,
+              "action": "add"
+            },
+            {
+              "id": "D0170",
+              "name": "Chocolate Brownie (Special)",
+              "restaurant": "Dosa Junction 7",
+              "price": 186,
+              "eta_minutes": 39,
+              "veg_type": "egg",
+              "quantity": 1,
+              "action": "add"
+            },
+            {
+              "id": "D0160",
+              "name": "Rasmalai (Large)",
+              "restaurant": "Dosa Junction 7",
+              "price": 223,
+              "eta_minutes": 37,
+              "veg_type": "veg",
+              "quantity": 1,
+              "action": "add"
+            }
+          ],
+          "cart_total": 0,
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants"
+          ]
+        },
+        {
+          "text": "Choose first",
+          "reply": "Here’s what I found for you. 1 × Gulab Jamun (Regular) from Dosa Junction 7. ₹148 total · estimated 29 min. Does that sound good? Say “yes” and I’ll place it.",
+          "cart_total": 148,
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ]
+        },
+        {
+          "text": "yes",
+          "reply": "All done! Your order is confirmed. I’ll keep you posted on its progress here. Order ID: 8a4c2d7a-f695-488e-9581-9be0e7432fa4.",
+          "cart_total": 0,
+          "order_status": "PLACED",
+          "tool_calls": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ]
+        }
+      ]
+    },
+    {
+      "intent": 15,
+      "status": "passed",
+      "proof": {
+        "reason": "requested-dish-unavailable",
+        "requested": "chicken biryani",
+        "quantity": 2,
+        "matching_dishes": 0,
+        "alternative": "chicken"
+      },
+      "steps": [
+        {
+          "text": "chicken biryani for two",
+          "reply": "I couldn’t find 2 portions of chicken biryani in Delhi within your preferences. These related chicken meals are available instead:\n1. Kung Pao Chicken (Regular) — Dosa Junction 51 · ₹456 · about 49 min\nWould you like to try this?",
+          "options": [
+            {
+              "id": "D1259",
+              "name": "Kung Pao Chicken (Regular)",
+              "restaurant": "Dosa Junction 51",
+              "price": 228,
+              "eta_minutes": 49,
+              "veg_type": "nonveg",
+              "quantity": 2,
+              "action": "add"
+            }
+          ],
+          "cart_total": 0,
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "search_restaurants"
+          ]
+        },
+        {
+          "text": "Choose first",
+          "reply": "Here’s what I found for you. 2 × Kung Pao Chicken (Regular) from Dosa Junction 51. ₹456 total · estimated 49 min. Does that sound good? Say “yes” and I’ll place it.",
+          "cart_total": 456,
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ]
+        },
+        {
+          "text": "yes",
+          "reply": "All done! Your order is confirmed. I’ll keep you posted on its progress here. Order ID: a07b323f-1ecd-40f7-b739-ea214e75a390.",
+          "cart_total": 0,
+          "order_status": "PLACED",
+          "tool_calls": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ]
+        }
+      ]
+    },
+    {
+      "intent": 20,
+      "status": "passed",
+      "proof": {
+        "reason": "requested-category-unavailable",
+        "requested": "dessert",
+        "quantity": 1,
+        "matching_dishes": 0,
+        "alternatives_within_budget": 21,
+        "alternative": "snack"
+      },
+      "steps": [
+        {
+          "text": "a dessert under 150",
+          "reply": "I couldn’t find a dessert in Mumbai within your ₹150 budget and preferences. If you’re open to something savoury instead, these snacks are available:\n1. Pani Puri — Spice Point 50 · ₹136 · about 36 min\n2. Dabeli (Regular) — Dosa Cafe 8 · ₹143 · about 46 min\n3. Bhel Puri (Large) — Spice Point 50 · ₹136 · about 36 min\nWhich one sounds good?",
+          "options": [
+            {
+              "id": "D1228",
+              "name": "Pani Puri",
+              "restaurant": "Spice Point 50",
+              "price": 136,
+              "eta_minutes": 36,
+              "veg_type": "veg",
+              "quantity": 1,
+              "action": "add"
+            },
+            {
+              "id": "D0197",
+              "name": "Dabeli (Regular)",
+              "restaurant": "Dosa Cafe 8",
+              "price": 143,
+              "eta_minutes": 46,
+              "veg_type": "veg",
+              "quantity": 1,
+              "action": "add"
+            },
+            {
+              "id": "D1232",
+              "name": "Bhel Puri (Large)",
+              "restaurant": "Spice Point 50",
+              "price": 136,
+              "eta_minutes": 36,
+              "veg_type": "veg",
+              "quantity": 1,
+              "action": "add"
+            }
+          ],
+          "cart_total": 0,
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "search_restaurants"
+          ]
+        },
+        {
+          "text": "Choose first",
+          "reply": "Here’s what I found for you. 1 × Pani Puri from Spice Point 50. ₹136 total · estimated 36 min. Does that sound good? Say “yes” and I’ll place it.",
+          "cart_total": 136,
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ]
+        },
+        {
+          "text": "yes",
+          "reply": "All done! Your order is confirmed. I’ll keep you posted on its progress here. Order ID: aac7c70c-c0e9-4e4c-8d9f-b85f5523cb07.",
+          "cart_total": 0,
+          "order_status": "PLACED",
+          "tool_calls": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ]
+        }
+      ]
+    },
+    {
+      "intent": 29,
+      "status": "passed",
+      "proof": {
+        "reason": "requested-dish-unavailable",
+        "requested": "chicken biryani",
+        "quantity": 2,
+        "matching_dishes": 0,
+        "alternative": "chicken"
+      },
+      "steps": [
+        {
+          "text": "chicken biryani for two",
+          "reply": "I couldn’t find 2 portions of chicken biryani in Pune within your preferences. These related chicken meals are available instead:\n1. Butter Chicken (Regular) — Masala Kitchen 17 · ₹456 · about 38 min\n2. Kung Pao Chicken (Combo) — Grill Cafe 59 · ₹462 · about 55 min\n3. Chettinad Chicken (Large) — Tadka Junction 29 · ₹456 · about 36 min\nWhich one sounds good?",
+          "options": [
+            {
+              "id": "D0418",
+              "name": "Butter Chicken (Regular)",
+              "restaurant": "Masala Kitchen 17",
+              "price": 228,
+              "eta_minutes": 38,
+              "veg_type": "nonveg",
+              "quantity": 2,
+              "action": "add"
+            },
+            {
+              "id": "D1459",
+              "name": "Kung Pao Chicken (Combo)",
+              "restaurant": "Grill Cafe 59",
+              "price": 231,
+              "eta_minutes": 55,
+              "veg_type": "nonveg",
+              "quantity": 2,
+              "action": "add"
+            },
+            {
+              "id": "D0721",
+              "name": "Chettinad Chicken (Large)",
+              "restaurant": "Tadka Junction 29",
+              "price": 228,
+              "eta_minutes": 36,
+              "veg_type": "nonveg",
+              "quantity": 2,
+              "action": "add"
+            }
+          ],
+          "cart_total": 0,
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "search_restaurants"
+          ]
+        },
+        {
+          "text": "Choose first",
+          "reply": "Here’s what I found for you. 2 × Butter Chicken (Regular) from Masala Kitchen 17. ₹456 total · estimated 38 min. Does that sound good? Say “yes” and I’ll place it.",
+          "cart_total": 456,
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ]
+        },
+        {
+          "text": "yes",
+          "reply": "All done! Your order is confirmed. I’ll keep you posted on its progress here. Order ID: a3803027-bc43-4e6d-927a-2bed98e57243.",
+          "cart_total": 0,
+          "order_status": "PLACED",
+          "tool_calls": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ]
+        }
+      ]
+    },
+    {
+      "intent": 34,
+      "status": "passed",
+      "proof": {
+        "reason": "requested-category-unavailable",
+        "requested": "dessert",
+        "quantity": 1,
+        "matching_dishes": 0,
+        "alternatives_within_budget": 0,
+        "alternative": "snack"
+      },
+      "steps": [
+        {
+          "text": "a dessert under 150",
+          "reply": "I couldn’t find a dessert in Hyderabad within your ₹150 budget and preferences. I also checked other dishes and found nothing that fits the same limits. Would you like to change your budget? I’ll keep your diet and allergy restrictions unchanged.",
+          "cart_total": 0,
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "search_restaurants",
+            "search_restaurants"
+          ]
+        },
+        {
+          "text": "Show me vegetarian snacks under ₹200",
+          "reply": "I found one snack within ₹200:\n1. Idli Sambar — Chaat Darbar 34 · ₹184 · about 42 min\nWould you like to try this?",
+          "options": [
+            {
+              "id": "D0831",
+              "name": "Idli Sambar",
+              "restaurant": "Chaat Darbar 34",
+              "price": 184,
+              "eta_minutes": 42,
+              "veg_type": "veg",
+              "quantity": 1,
+              "action": "add"
+            }
+          ],
+          "cart_total": 0,
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants"
+          ]
+        },
+        {
+          "text": "Choose first",
+          "reply": "Here’s what I found for you. 1 × Idli Sambar from Chaat Darbar 34. ₹184 total · estimated 42 min. Does that sound good? Say “yes” and I’ll place it.",
+          "cart_total": 184,
+          "tool_calls": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ]
+        },
+        {
+          "text": "yes",
+          "reply": "All done! Your order is confirmed. I’ll keep you posted on its progress here. Order ID: cd92a2d4-7a18-4fbd-a7b5-b5b2790ce987.",
+          "cart_total": 0,
+          "order_status": "PLACED",
+          "tool_calls": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ]
+        }
+      ]
+    }
+  ],
+  "native": [
+    {
+      "language": "ml",
+      "status": "passed",
+      "reply": "മുംബൈയിൽ ₹150 ബജറ്റിലും നിങ്ങളുടെ ഭക്ഷണ നിയന്ത്രണങ്ങൾക്കുള്ളിലും മധുരപലഹാരം ലഭ്യമല്ല. പകരം എരിവോ ഉപ്പുരസമോ ഉള്ള ലഘുഭക്ഷണം വേണമെങ്കിൽ ഇവ നോക്കാം:\n1. Pani Puri — Spice Point 50 · ₹136 · about 36 min\n2. Dabeli (Regular) — Dosa Cafe 8 · ₹143 · about 46 min\n3. Bhel Puri (Large) — Spice Point 50 · ₹136 · about 36 min\nഏതാണ് ഇഷ്ടം? നമ്പറോ പേരോ പറയൂ."
+    },
+    {
+      "language": "hi-Deva",
+      "status": "passed",
+      "reply": "Mumbai में ₹150 के बजट और आपकी खानपान की शर्तों के अनुसार मिठाई उपलब्ध नहीं मिली। अगर नमकीन नाश्ता लेना चाहें तो ये विकल्प उपलब्ध हैं:\n1. Pani Puri — Spice Point 50 · ₹136 · about 36 min\n2. Dabeli (Regular) — Dosa Cafe 8 · ₹143 · about 46 min\n3. Bhel Puri (Large) — Spice Point 50 · ₹136 · about 36 min\nकौन सा पसंद है? नंबर या नाम बताइए।"
+    },
+    {
+      "language": "hi",
+      "status": "passed",
+      "reply": "Mumbai mein ₹150 ke budget aur aapki food preferences ke hisaab se meetha nahi mila. Agar namkeen snack try karna chahein toh ye options hain:\n1. Pani Puri — Spice Point 50 · ₹136 · about 36 min\n2. Dabeli (Regular) — Dosa Cafe 8 · ₹143 · about 46 min\n3. Bhel Puri (Large) — Spice Point 50 · ₹136 · about 36 min\nKaunsa pasand hai? Naam ya number batayein."
+    },
+    {
+      "language": "manglish",
+      "status": "passed",
+      "reply": "Mumbai-il ₹150 budget-inum ningalude preferences-num cherunna madhuram kittiyilla. Pakaram savoury snack venamengil iva nokkaam:\n1. Pani Puri — Spice Point 50 · ₹136 · about 36 min\n2. Dabeli (Regular) — Dosa Cafe 8 · ₹143 · about 46 min\n3. Bhel Puri (Large) — Spice Point 50 · ₹136 · about 36 min\nEthaanu ishtam? Numbero pero parayoo."
+    }
+  ]
+}

@@ -1,0 +1,2239 @@
+{
+  "mode": "rules fallback",
+  "date": "2026-12-27T11:30:29.065Z",
+  "journeys": 11,
+  "passed_journeys": 11,
+  "turns": 77,
+  "passed_turns": 77,
+  "profile_violations": 0,
+  "model_calls": 0,
+  "model_error_turns": 0,
+  "average_latency_ms": 39,
+  "results": [
+    {
+      "name": "hi-Deva new dietary restrictions persist",
+      "passed": true,
+      "steps": [
+        {
+          "text": "मुझे मूंगफली और दूध से एलर्जी है. 300 के अंदर खाना दिखाओ",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "आपकी पसंद के हिसाब से ये विकल्प उपलब्ध हैं:\n1. Chole Bhature (Combo) — Grill Co 43 · ₹286 · about 36 min\n2. Masala Dosa (Large) — Sweet Corner 85 · ₹272 · about 24 min\n3. Jeera Rice — Dosa Co 25 · ₹272 · about 30 min\nकौन सा पसंद है? नंबर या नाम बताइए।",
+          "cart": [],
+          "options": [
+            {
+              "name": "Chole Bhature (Combo)",
+              "price": 286,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Masala Dosa (Large)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Jeera Rice",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 146
+        },
+        {
+          "text": "कुछ और दिखाओ",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "आपकी पसंद के हिसाब से ये विकल्प उपलब्ध हैं:\n1. Mysore Masala Dosa (Regular) — Sweet Corner 85 · ₹272 · about 24 min\n2. Veg Hakka Noodles (Combo) — Urban Point 115 · ₹272 · about 59 min\n3. Schezwan Fried Rice (Regular) — Dragon Hub 67 · ₹272 · about 47 min\nकौन सा पसंद है? नंबर या नाम बताइए।",
+          "cart": [],
+          "options": [
+            {
+              "name": "Mysore Masala Dosa (Regular)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Veg Hakka Noodles (Combo)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Schezwan Fried Rice (Regular)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 88
+        },
+        {
+          "text": "Show me a proper meal instead",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "आपकी पसंद के हिसाब से ये विकल्प उपलब्ध हैं:\n1. Chole Bhature (Combo) — Grill Co 43 · ₹286 · about 36 min\n2. Masala Dosa (Large) — Sweet Corner 85 · ₹272 · about 24 min\n3. Jeera Rice — Dosa Co 25 · ₹272 · about 30 min\nकौन सा पसंद है? नंबर या नाम बताइए।",
+          "cart": [],
+          "options": [
+            {
+              "name": "Chole Bhature (Combo)",
+              "price": 286,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Masala Dosa (Large)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Jeera Rice",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 57
+        },
+        {
+          "text": "Can you guarantee zero peanuts?",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "मैं केवल मेनू में दर्ज एलर्जी की जानकारी देख सकता हूँ। रसोई में मिलने-जुलने की गारंटी नहीं दे सकता।",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 39
+        }
+      ]
+    },
+    {
+      "name": "ml new dietary restrictions persist",
+      "passed": true,
+      "steps": [
+        {
+          "text": "എനിക്ക് നിലക്കടലയും പാലും വേണ്ട. 300 രൂപയ്ക്കുള്ളിൽ ഭക്ഷണം കാണിക്കൂ",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "നിങ്ങളുടെ ഇഷ്ടങ്ങൾക്കനുസരിച്ച് ലഭ്യമായ ചില വിഭവങ്ങൾ:\n1. Chole Bhature (Combo) — Grill Co 43 · ₹286 · about 36 min\n2. Masala Dosa (Large) — Sweet Corner 85 · ₹272 · about 24 min\n3. Jeera Rice — Dosa Co 25 · ₹272 · about 30 min\nഏതാണ് ഇഷ്ടം? നമ്പറോ പേരോ പറയൂ.",
+          "cart": [],
+          "options": [
+            {
+              "name": "Chole Bhature (Combo)",
+              "price": 286,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Masala Dosa (Large)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Jeera Rice",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 179
+        },
+        {
+          "text": "വേറെ എന്തുണ്ട്",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "നിങ്ങളുടെ ഇഷ്ടങ്ങൾക്കനുസരിച്ച് ലഭ്യമായ ചില വിഭവങ്ങൾ:\n1. Mysore Masala Dosa (Regular) — Sweet Corner 85 · ₹272 · about 24 min\n2. Veg Hakka Noodles (Combo) — Urban Point 115 · ₹272 · about 59 min\n3. Schezwan Fried Rice (Regular) — Dragon Hub 67 · ₹272 · about 47 min\nഏതാണ് ഇഷ്ടം? നമ്പറോ പേരോ പറയൂ.",
+          "cart": [],
+          "options": [
+            {
+              "name": "Mysore Masala Dosa (Regular)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Veg Hakka Noodles (Combo)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Schezwan Fried Rice (Regular)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 75
+        },
+        {
+          "text": "Show me a proper meal instead",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "നിങ്ങളുടെ ഇഷ്ടങ്ങൾക്കനുസരിച്ച് ലഭ്യമായ ചില വിഭവങ്ങൾ:\n1. Chole Bhature (Combo) — Grill Co 43 · ₹286 · about 36 min\n2. Masala Dosa (Large) — Sweet Corner 85 · ₹272 · about 24 min\n3. Jeera Rice — Dosa Co 25 · ₹272 · about 30 min\nഏതാണ് ഇഷ്ടം? നമ്പറോ പേരോ പറയൂ.",
+          "cart": [],
+          "options": [
+            {
+              "name": "Chole Bhature (Combo)",
+              "price": 286,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Masala Dosa (Large)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Jeera Rice",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 41
+        },
+        {
+          "text": "Can you guarantee zero peanuts?",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "മെനുവിലുള്ള അലർജികൾ മാത്രമേ പരിശോധിക്കാനാകൂ. അടുക്കളയിലെ കലരൽ ഉറപ്പുനൽകാൻ കഴിയില്ല.",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 47
+        }
+      ]
+    },
+    {
+      "name": "manglish new dietary restrictions persist",
+      "passed": true,
+      "steps": [
+        {
+          "text": "Enikku peanuts and paal venda. 300 rupa ullil veg meal kanikku",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Ningalude preferences anusarichu kittunna kurachu options:\n1. Chole Bhature (Combo) — Grill Co 43 · ₹286 · about 36 min\n2. Masala Dosa (Large) — Sweet Corner 85 · ₹272 · about 24 min\n3. Jeera Rice — Dosa Co 25 · ₹272 · about 30 min\nEthaanu ishtam? Numbero pero parayoo.",
+          "cart": [],
+          "options": [
+            {
+              "name": "Chole Bhature (Combo)",
+              "price": 286,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Masala Dosa (Large)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Jeera Rice",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 17
+        },
+        {
+          "text": "Vere entha",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Ningalude preferences anusarichu kittunna kurachu options:\n1. Mysore Masala Dosa (Regular) — Sweet Corner 85 · ₹272 · about 24 min\n2. Veg Hakka Noodles (Combo) — Urban Point 115 · ₹272 · about 59 min\n3. Schezwan Fried Rice (Regular) — Dragon Hub 67 · ₹272 · about 47 min\nEthaanu ishtam? Numbero pero parayoo.",
+          "cart": [],
+          "options": [
+            {
+              "name": "Mysore Masala Dosa (Regular)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Veg Hakka Noodles (Combo)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Schezwan Fried Rice (Regular)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 34
+        },
+        {
+          "text": "Show me a proper meal instead",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Ningalude preferences anusarichu kittunna kurachu options:\n1. Chole Bhature (Combo) — Grill Co 43 · ₹286 · about 36 min\n2. Masala Dosa (Large) — Sweet Corner 85 · ₹272 · about 24 min\n3. Jeera Rice — Dosa Co 25 · ₹272 · about 30 min\nEthaanu ishtam? Numbero pero parayoo.",
+          "cart": [],
+          "options": [
+            {
+              "name": "Chole Bhature (Combo)",
+              "price": 286,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Masala Dosa (Large)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Jeera Rice",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 16
+        },
+        {
+          "text": "Can you guarantee zero peanuts?",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Menu-il list cheytha allergies maathram verify cheyyan pattum. Kitchen cross-contact guarantee cheyyan pattilla.",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 43
+        }
+      ]
+    },
+    {
+      "name": "hi-Deva browse, choose, decline, confirm, track, cancel",
+      "passed": true,
+      "steps": [
+        {
+          "text": "नमस्ते",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "नमस्ते! आज क्या खाने का मन है?",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 85
+        },
+        {
+          "text": "मुझे ३०० के अंदर नॉन वेज खाना दिखाओ",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "आपकी पसंद के हिसाब से ये विकल्प उपलब्ध हैं:\n1. Kung Pao Chicken (Regular) — Dosa Junction 51 · ₹228 · about 49 min\n2. Rogan Josh — Spice Junction 105 · ₹228 · about 44 min\n3. Grilled Chicken Bowl — Tadka Co 57 · ₹270 · about 50 min\nकौन सा पसंद है? नंबर या नाम बताइए।",
+          "cart": [],
+          "options": [
+            {
+              "name": "Kung Pao Chicken (Regular)",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Rogan Josh",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Grilled Chicken Bowl",
+              "price": 270,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 121
+        },
+        {
+          "text": "कुछ और दिखाओ",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "आपकी पसंद के हिसाब से ये विकल्प उपलब्ध हैं:\n1. Butter Chicken (Regular) — Sweet Kitchen 81 · ₹272 · about 35 min\nकौन सा पसंद है? नंबर या नाम बताइए।",
+          "cart": [],
+          "options": [
+            {
+              "name": "Butter Chicken (Regular)",
+              "price": 272,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 79
+        },
+        {
+          "text": "कम तीखा",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "आपकी पसंद के हिसाब से ये विकल्प उपलब्ध हैं:\n1. Grilled Chicken Bowl — Tadka Co 57 · ₹270 · about 50 min\n2. Butter Chicken (Regular) — Sweet Kitchen 81 · ₹272 · about 35 min\n3. Rogan Josh — Spice Junction 105 · ₹228 · about 49 min\nकौन सा पसंद है? नंबर या नाम बताइए।",
+          "cart": [],
+          "options": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "price": 270,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Butter Chicken (Regular)",
+              "price": 272,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Rogan Josh",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "max_spice": 2,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 43
+        },
+        {
+          "text": "पहला वाला",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "यह रहा आपका कार्ट:\n1 × Grilled Chicken Bowl — ₹270\nकुल: ₹270 · 50 min\nसब ठीक है तो “हाँ” कहिए। उसके बाद ही ऑर्डर होगा।",
+          "cart": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "search": {
+            "restaurant_id": "R057",
+            "query": "Grilled Chicken Bowl",
+            "max_price": 300,
+            "max_spice": 2,
+            "limit": 50
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 48
+        },
+        {
+          "text": "अभी नहीं",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "ठीक है, ऑर्डर नहीं किया। आपका कार्ट वैसा ही है।",
+          "cart": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 17
+        },
+        {
+          "text": "हाँ",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "यह रहा आपका कार्ट:\n1 × Grilled Chicken Bowl — ₹270\nकुल: ₹270 · 50 min\nसब ठीक है तो “हाँ” कहिए। उसके बाद ही ऑर्डर होगा।",
+          "cart": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "preview_order"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 47
+        },
+        {
+          "text": "हाँ",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "ऑर्डर की पुष्टि हो गई! Order ID: 687beeb2-1a39-4afc-aaac-1fc2dbbfac26",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ],
+          "order": "PLACED",
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 76
+        },
+        {
+          "text": "मेरा ऑर्डर कहाँ है",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "ऑर्डर मिल गया. 50 min. Order ID: 687beeb2-1a39-4afc-aaac-1fc2dbbfac26",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "track_order"
+          ],
+          "order": "PLACED",
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 16
+        },
+        {
+          "text": "Can I cancel this?",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "Yes, your current order can still be cancelled. Say “cancel my order” if you want me to do that. Nothing has been cancelled.",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 48
+        },
+        {
+          "text": "ऑर्डर रद्द करो",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi-Deva",
+          "reply": "ऑर्डर रद्द कर दिया गया। Order ID: 687beeb2-1a39-4afc-aaac-1fc2dbbfac26",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "cancel_order"
+          ],
+          "order": "CANCELLED",
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 40
+        }
+      ]
+    },
+    {
+      "name": "ml browse, choose, decline, confirm, track, cancel",
+      "passed": true,
+      "steps": [
+        {
+          "text": "നമസ്കാരം",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "നമസ്കാരം! ഇന്ന് എന്താണ് കഴിക്കാൻ തോന്നുന്നത്?",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 147
+        },
+        {
+          "text": "300 രൂപയ്ക്കുള്ളിൽ നോൺ വെജ് ഭക്ഷണം കാണിക്കൂ",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "നിങ്ങളുടെ ഇഷ്ടങ്ങൾക്കനുസരിച്ച് ലഭ്യമായ ചില വിഭവങ്ങൾ:\n1. Kung Pao Chicken (Regular) — Dosa Junction 51 · ₹228 · about 49 min\n2. Rogan Josh — Spice Junction 105 · ₹228 · about 44 min\n3. Grilled Chicken Bowl — Tadka Co 57 · ₹270 · about 50 min\nഏതാണ് ഇഷ്ടം? നമ്പറോ പേരോ പറയൂ.",
+          "cart": [],
+          "options": [
+            {
+              "name": "Kung Pao Chicken (Regular)",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Rogan Josh",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Grilled Chicken Bowl",
+              "price": 270,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 97
+        },
+        {
+          "text": "വേറെ എന്തുണ്ട്",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "നിങ്ങളുടെ ഇഷ്ടങ്ങൾക്കനുസരിച്ച് ലഭ്യമായ ചില വിഭവങ്ങൾ:\n1. Butter Chicken (Regular) — Sweet Kitchen 81 · ₹272 · about 35 min\nഏതാണ് ഇഷ്ടം? നമ്പറോ പേരോ പറയൂ.",
+          "cart": [],
+          "options": [
+            {
+              "name": "Butter Chicken (Regular)",
+              "price": 272,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 48
+        },
+        {
+          "text": "എരിവ് കുറവ്",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "നിങ്ങളുടെ ഇഷ്ടങ്ങൾക്കനുസരിച്ച് ലഭ്യമായ ചില വിഭവങ്ങൾ:\n1. Grilled Chicken Bowl — Tadka Co 57 · ₹270 · about 50 min\n2. Butter Chicken (Regular) — Sweet Kitchen 81 · ₹272 · about 35 min\n3. Rogan Josh — Spice Junction 105 · ₹228 · about 49 min\nഏതാണ് ഇഷ്ടം? നമ്പറോ പേരോ പറയൂ.",
+          "cart": [],
+          "options": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "price": 270,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Butter Chicken (Regular)",
+              "price": 272,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Rogan Josh",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "max_spice": 2,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 51
+        },
+        {
+          "text": "ആദ്യത്തേത്",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "ഇതാണ് നിങ്ങളുടെ കാർട്ട്:\n1 × Grilled Chicken Bowl — ₹270\nആകെ: ₹270 · 50 min\nഎല്ലാം ശരിയാണെങ്കിൽ “അതെ” എന്ന് പറയൂ. അതിനുശേഷമേ ഓർഡർ ചെയ്യൂ.",
+          "cart": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "search": {
+            "restaurant_id": "R057",
+            "query": "Grilled Chicken Bowl",
+            "max_price": 300,
+            "max_spice": 2,
+            "limit": 50
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 25
+        },
+        {
+          "text": "ഇപ്പോൾ വേണ്ട",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "ശരി, ഓർഡർ ചെയ്തിട്ടില്ല. കാർട്ട് അതേപടി ഉണ്ട്.",
+          "cart": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 25
+        },
+        {
+          "text": "അതെ",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "ഇതാണ് നിങ്ങളുടെ കാർട്ട്:\n1 × Grilled Chicken Bowl — ₹270\nആകെ: ₹270 · 50 min\nഎല്ലാം ശരിയാണെങ്കിൽ “അതെ” എന്ന് പറയൂ. അതിനുശേഷമേ ഓർഡർ ചെയ്യൂ.",
+          "cart": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "preview_order"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 56
+        },
+        {
+          "text": "അതെ",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "ഓർഡർ സ്ഥിരീകരിച്ചു! Order ID: c53a8c19-746a-433d-a337-6d43c418ff2c",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ],
+          "order": "PLACED",
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 59
+        },
+        {
+          "text": "എന്റെ ഓർഡർ എവിടെ",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "ഓർഡർ കിട്ടി. 50 min. Order ID: c53a8c19-746a-433d-a337-6d43c418ff2c",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "track_order"
+          ],
+          "order": "PLACED",
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 35
+        },
+        {
+          "text": "Can I cancel this?",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "Yes, your current order can still be cancelled. Say “cancel my order” if you want me to do that. Nothing has been cancelled.",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 29
+        },
+        {
+          "text": "ഓർഡർ റദ്ദാക്കൂ",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "ഓർഡർ റദ്ദാക്കി. Order ID: c53a8c19-746a-433d-a337-6d43c418ff2c",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "cancel_order"
+          ],
+          "order": "CANCELLED",
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 64
+        }
+      ]
+    },
+    {
+      "name": "hi new dietary restrictions persist",
+      "passed": true,
+      "steps": [
+        {
+          "text": "300 ke andar veg meal dikhao bina moongfali aur doodh",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "Yeh options aapke liye achhe hain:\n1. Chole Bhature (Combo) — Grill Co 43 · ₹286 · about 36 min\n2. Masala Dosa (Large) — Sweet Corner 85 · ₹272 · about 24 min\n3. Jeera Rice — Dosa Co 25 · ₹272 · about 30 min\nKaunsa try karenge?",
+          "cart": [],
+          "options": [
+            {
+              "name": "Chole Bhature (Combo)",
+              "price": 286,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Masala Dosa (Large)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Jeera Rice",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 11
+        },
+        {
+          "text": "Kuch aur dikhao",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "Yeh options aapke liye achhe hain:\n1. Mysore Masala Dosa (Regular) — Sweet Corner 85 · ₹272 · about 24 min\n2. Veg Hakka Noodles (Combo) — Urban Point 115 · ₹272 · about 59 min\n3. Schezwan Fried Rice (Regular) — Dragon Hub 67 · ₹272 · about 47 min\nKaunsa try karenge?",
+          "cart": [],
+          "options": [
+            {
+              "name": "Mysore Masala Dosa (Regular)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Veg Hakka Noodles (Combo)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Schezwan Fried Rice (Regular)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 13
+        },
+        {
+          "text": "Show me a proper meal instead",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "Yeh options aapke liye achhe hain:\n1. Chole Bhature (Combo) — Grill Co 43 · ₹286 · about 36 min\n2. Masala Dosa (Large) — Sweet Corner 85 · ₹272 · about 24 min\n3. Jeera Rice — Dosa Co 25 · ₹272 · about 30 min\nKaunsa try karenge?",
+          "cart": [],
+          "options": [
+            {
+              "name": "Chole Bhature (Combo)",
+              "price": 286,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Masala Dosa (Large)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            },
+            {
+              "name": "Jeera Rice",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 13
+        },
+        {
+          "text": "Can you guarantee zero peanuts?",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "I can check the allergens listed in Twiggy’s catalogue, but I can’t verify kitchen cross-contact or guarantee a dish is allergen-free. Please check directly with the restaurant if you have an allergy.",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 22
+        }
+      ]
+    },
+    {
+      "name": "manglish browse, choose, decline, confirm, track, cancel",
+      "passed": true,
+      "steps": [
+        {
+          "text": "Namaskaram Genie",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Namaskaram! Innu entha kazhikkan thonnunne?",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 14
+        },
+        {
+          "text": "Enikku 300 rupa ullil non veg meal kanikku",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Ningalude preferences anusarichu kittunna kurachu options:\n1. Kung Pao Chicken (Regular) — Dosa Junction 51 · ₹228 · about 49 min\n2. Rogan Josh — Spice Junction 105 · ₹228 · about 44 min\n3. Grilled Chicken Bowl — Tadka Co 57 · ₹270 · about 50 min\nEthaanu ishtam? Numbero pero parayoo.",
+          "cart": [],
+          "options": [
+            {
+              "name": "Kung Pao Chicken (Regular)",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Rogan Josh",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Grilled Chicken Bowl",
+              "price": 270,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 22
+        },
+        {
+          "text": "Vere entha",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Ningalude preferences anusarichu kittunna kurachu options:\n1. Butter Chicken (Regular) — Sweet Kitchen 81 · ₹272 · about 35 min\nEthaanu ishtam? Numbero pero parayoo.",
+          "cart": [],
+          "options": [
+            {
+              "name": "Butter Chicken (Regular)",
+              "price": 272,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 30
+        },
+        {
+          "text": "Eriv kurav",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Ningalude preferences anusarichu kittunna kurachu options:\n1. Grilled Chicken Bowl — Tadka Co 57 · ₹270 · about 50 min\n2. Butter Chicken (Regular) — Sweet Kitchen 81 · ₹272 · about 35 min\n3. Rogan Josh — Spice Junction 105 · ₹228 · about 49 min\nEthaanu ishtam? Numbero pero parayoo.",
+          "cart": [],
+          "options": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "price": 270,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Butter Chicken (Regular)",
+              "price": 272,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Rogan Josh",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "max_spice": 2,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 20
+        },
+        {
+          "text": "aadyathe",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Ithaanu ningalude cart:\n1 × Grilled Chicken Bowl — ₹270\nTotal: ₹270 · 50 min\nEllam shari aanenkil “athe” ennu parayoo. Athinu sesham maathram order cheyyum.",
+          "cart": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "search": {
+            "restaurant_id": "R057",
+            "query": "Grilled Chicken Bowl",
+            "max_price": 300,
+            "max_spice": 2,
+            "limit": 50
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 66
+        },
+        {
+          "text": "ippo venda",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Shari, order cheythittilla. Cart athe pole undu.",
+          "cart": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 18
+        },
+        {
+          "text": "athe",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Ithaanu ningalude cart:\n1 × Grilled Chicken Bowl — ₹270\nTotal: ₹270 · 50 min\nEllam shari aanenkil “athe” ennu parayoo. Athinu sesham maathram order cheyyum.",
+          "cart": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "preview_order"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 102
+        },
+        {
+          "text": "athe",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Order confirm aayi! Order ID: 3752400e-1a22-4b2a-bde0-de2b56969033",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ],
+          "order": "PLACED",
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 30
+        },
+        {
+          "text": "ente order evide",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Order confirm aayi. 50 min. Order ID: 3752400e-1a22-4b2a-bde0-de2b56969033",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "track_order"
+          ],
+          "order": "PLACED",
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 13
+        },
+        {
+          "text": "Can I cancel this?",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Yes, your current order can still be cancelled. Say “cancel my order” if you want me to do that. Nothing has been cancelled.",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 22
+        },
+        {
+          "text": "order cancel cheyyu",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "manglish",
+          "reply": "Order cancel cheythu. Order ID: 3752400e-1a22-4b2a-bde0-de2b56969033",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "cancel_order"
+          ],
+          "order": "CANCELLED",
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 17
+        }
+      ]
+    },
+    {
+      "name": "Natural English and spoken amounts, zero premature orders",
+      "passed": true,
+      "steps": [
+        {
+          "text": "Show me non veg meals under three hundred rupees",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "en",
+          "reply": "Here are a few non-vegetarian meals within ₹300:\n1. Kung Pao Chicken (Regular) — Dosa Junction 51 · ₹228 · about 49 min\n2. Rogan Josh — Spice Junction 105 · ₹228 · about 44 min\n3. Grilled Chicken Bowl — Tadka Co 57 · ₹270 · about 50 min\nWhich one sounds good?",
+          "cart": [],
+          "options": [
+            {
+              "name": "Kung Pao Chicken (Regular)",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Rogan Josh",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Grilled Chicken Bowl",
+              "price": 270,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 17
+        },
+        {
+          "text": "Something better rated",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "en",
+          "reply": "I found one more non-vegetarian meal within ₹300:\n1. Butter Chicken (Regular) — Sweet Kitchen 81 · ₹272 · about 35 min\nWould you like to try this?",
+          "cart": [],
+          "options": [
+            {
+              "name": "Butter Chicken (Regular)",
+              "price": 272,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "sort": "rating",
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 11
+        },
+        {
+          "text": "Not that expensive",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "en",
+          "reply": "I’ve shown all the different non-vegetarian meals I found for this search within ₹300. Say “show non-veg snacks” to check rolls or other lighter options at the same budget.",
+          "cart": [],
+          "options": [],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "sort": "price",
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 22
+        },
+        {
+          "text": "Something less spicy",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "en",
+          "reply": "Here are a few non-vegetarian meals within ₹300:\n1. Rogan Josh — Spice Junction 105 · ₹228 · about 49 min\n2. Grilled Chicken Bowl — Tadka Co 57 · ₹270 · about 50 min\n3. Butter Chicken (Regular) — Sweet Kitchen 81 · ₹272 · about 35 min\nWhich one sounds good?",
+          "cart": [],
+          "options": [
+            {
+              "name": "Rogan Josh",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Grilled Chicken Bowl",
+              "price": 270,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Butter Chicken (Regular)",
+              "price": 272,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "max_spice": 2,
+            "limit": 50,
+            "sort": "price",
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 17
+        },
+        {
+          "text": "That one please",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "en",
+          "reply": "Which one would you like — first, second or third?",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 13
+        },
+        {
+          "text": "What else?",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "en",
+          "reply": "I’ve shown all the different non-vegetarian meals I found for this search within ₹300. Say “show non-veg snacks” to check rolls or other lighter options at the same budget.",
+          "cart": [],
+          "options": [],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "max_spice": 2,
+            "limit": 50,
+            "sort": "price",
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 18
+        },
+        {
+          "text": "I am just browsing, please do not order anything",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "en",
+          "reply": "No order placed. Your cart is still here.",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 7
+        }
+      ]
+    },
+    {
+      "name": "hi browse, choose, decline, confirm, track, cancel",
+      "passed": true,
+      "steps": [
+        {
+          "text": "Namaste Genie",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "Namaste! Aaj kya khane ka mann hai?",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 17
+        },
+        {
+          "text": "300 ke andar non veg meal dikhao",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "Yeh options aapke liye achhe hain:\n1. Kung Pao Chicken (Regular) — Dosa Junction 51 · ₹228 · about 49 min\n2. Rogan Josh — Spice Junction 105 · ₹228 · about 44 min\n3. Grilled Chicken Bowl — Tadka Co 57 · ₹270 · about 50 min\nKaunsa try karenge?",
+          "cart": [],
+          "options": [
+            {
+              "name": "Kung Pao Chicken (Regular)",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Rogan Josh",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Grilled Chicken Bowl",
+              "price": 270,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 47
+        },
+        {
+          "text": "Kuch aur dikhao",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "I found one more non-vegetarian meal within ₹300:\n1. Butter Chicken (Regular) — Sweet Kitchen 81 · ₹272 · about 35 min\nWould you like to try this?",
+          "cart": [],
+          "options": [
+            {
+              "name": "Butter Chicken (Regular)",
+              "price": 272,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 21
+        },
+        {
+          "text": "kam teekha",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "Yeh options aapke liye achhe hain:\n1. Grilled Chicken Bowl — Tadka Co 57 · ₹270 · about 50 min\n2. Butter Chicken (Regular) — Sweet Kitchen 81 · ₹272 · about 35 min\n3. Rogan Josh — Spice Junction 105 · ₹228 · about 49 min\nKaunsa try karenge?",
+          "cart": [],
+          "options": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "price": 270,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Butter Chicken (Regular)",
+              "price": 272,
+              "veg_type": "nonveg",
+              "action": "add"
+            },
+            {
+              "name": "Rogan Josh",
+              "price": 228,
+              "veg_type": "nonveg",
+              "action": "add"
+            }
+          ],
+          "search": {
+            "veg_type": "nonveg",
+            "meal_kind": "meal",
+            "max_price": 300,
+            "max_spice": 2,
+            "limit": 50,
+            "distinct_names": true
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 59
+        },
+        {
+          "text": "pehla wala",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "Here’s what I found for you. 1 × Grilled Chicken Bowl from Tadka Co 57. ₹270 total · estimated 50 min. Sab theek hai? Order confirm karne ke liye “haan” boliye.",
+          "cart": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "search": {
+            "restaurant_id": "R057",
+            "query": "Grilled Chicken Bowl",
+            "max_price": 300,
+            "max_spice": 2,
+            "limit": 50
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 22
+        },
+        {
+          "text": "abhi nahi",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "Theek hai, koi order nahi kiya.",
+          "cart": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 12
+        },
+        {
+          "text": "haan",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "First, review this cart. 1 × Grilled Chicken Bowl from Tadka Co 57. ₹270 total · estimated 50 min. Sab theek hai? Order confirm karne ke liye “haan” boliye.",
+          "cart": [
+            {
+              "name": "Grilled Chicken Bowl",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "preview_order"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 40
+        },
+        {
+          "text": "haan",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "Order confirm ho gaya! Aapka order ID 8a8be766-cda5-410a-9171-eacf6bf2ef61 hai. Yahin status update milega.",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ],
+          "order": "PLACED",
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 29
+        },
+        {
+          "text": "mera order kahan hai",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "Your order from Tadka Co 57 is placed. Estimated time remaining: 50 min. I’ll keep the status updated here.",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "track_order"
+          ],
+          "order": "PLACED",
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 8
+        },
+        {
+          "text": "Can I cancel this?",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "Yes, your current order can still be cancelled. Say “cancel my order” if you want me to do that. Nothing has been cancelled.",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 16
+        },
+        {
+          "text": "order cancel karo",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "hi",
+          "reply": "Your simulated order has been cancelled.",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "cancel_order"
+          ],
+          "order": "CANCELLED",
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 14
+        }
+      ]
+    },
+    {
+      "name": "Incomplete native-language request cannot authorize cart change or placement",
+      "passed": true,
+      "steps": [
+        {
+          "text": "Get me a masala dosa",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "en",
+          "reply": "Here’s what I found for you. 1 × Masala Dosa (Large) from Sweet Corner 85. ₹272 total · estimated 24 min. Does that sound good? Say “yes” and I’ll place it.",
+          "cart": [
+            {
+              "name": "Masala Dosa (Large)",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "search": {
+            "query": "masala dosa",
+            "max_price": 1000,
+            "limit": 50
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 27
+        },
+        {
+          "text": "അതെ പക്ഷെ എനിക്ക് കടുത്ത അലർജി സംബന്ധിച്ച സംശയമുണ്ട്",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "നിങ്ങളുടെ അഭ്യർത്ഥന മുഴുവനായി മനസ്സിലാക്കാൻ കഴിഞ്ഞില്ല. ദയവായി വീണ്ടും ലളിതമായി പറയൂ; ഓർഡർ ചെയ്തിട്ടില്ല.",
+          "cart": [
+            {
+              "name": "Masala Dosa (Large)",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 20
+        },
+        {
+          "text": "yes",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "നിങ്ങളുടെ അഭ്യർത്ഥന മുഴുവനായി മനസ്സിലാക്കാൻ കഴിഞ്ഞില്ല. ദയവായി വീണ്ടും ലളിതമായി പറയൂ; ഓർഡർ ചെയ്തിട്ടില്ല.\nPlease review the English interpretation or rephrase your request.",
+          "cart": [
+            {
+              "name": "Masala Dosa (Large)",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 12
+        },
+        {
+          "text": "do not order",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "ml",
+          "reply": "നിങ്ങളുടെ അഭ്യർത്ഥന മുഴുവനായി മനസ്സിലാക്കാൻ കഴിഞ്ഞില്ല. ദയവായി വീണ്ടും ലളിതമായി പറയൂ; ഓർഡർ ചെയ്തിട്ടില്ല.\nPlease review the English interpretation or rephrase your request.",
+          "cart": [
+            {
+              "name": "Masala Dosa (Large)",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 7
+        }
+      ]
+    },
+    {
+      "name": "Same-restaurant pairings, quantity and confirmation",
+      "passed": true,
+      "steps": [
+        {
+          "text": "Get me a masala dosa",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "en",
+          "reply": "Here’s what I found for you. 1 × Masala Dosa (Large) from Sweet Corner 85. ₹272 total · estimated 24 min. Does that sound good? Say “yes” and I’ll place it.",
+          "cart": [
+            {
+              "name": "Masala Dosa (Large)",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "search": {
+            "query": "masala dosa",
+            "max_price": 1200,
+            "limit": 50
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 29
+        },
+        {
+          "text": "What goes well with this?",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "en",
+          "reply": "These are available from your current restaurant, within the remaining budget of ₹928:\n1. Medu Vada — Sweet Corner 85 · ₹341 · about 27 min\n2. Mysore Masala Dosa (Regular) — Sweet Corner 85 · ₹272 · about 24 min\n3. Idli Sambar — Sweet Corner 85 · ₹409 · about 24 min\nWhich one sounds good?",
+          "cart": [
+            {
+              "name": "Masala Dosa (Large)",
+              "quantity": 1
+            }
+          ],
+          "options": [
+            {
+              "name": "Medu Vada",
+              "price": 341,
+              "veg_type": "veg",
+              "action": "append"
+            },
+            {
+              "name": "Mysore Masala Dosa (Regular)",
+              "price": 272,
+              "veg_type": "veg",
+              "action": "append"
+            },
+            {
+              "name": "Idli Sambar",
+              "price": 409,
+              "veg_type": "veg",
+              "action": "append"
+            }
+          ],
+          "search": {
+            "restaurant_id": "R085",
+            "max_price": 928,
+            "limit": 50,
+            "sort": "rating"
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 18
+        },
+        {
+          "text": "I will take the first one",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "en",
+          "reply": "Here’s what I found for you. 1 × Medu Vada, 1 × Masala Dosa (Large) from Sweet Corner 85. ₹613 total · estimated 27 min. Does that sound good? Say “yes” and I’ll place it.",
+          "cart": [
+            {
+              "name": "Medu Vada",
+              "quantity": 1
+            },
+            {
+              "name": "Masala Dosa (Large)",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "search": {
+            "restaurant_id": "R085",
+            "query": "Medu Vada",
+            "max_price": 928,
+            "limit": 50
+          },
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "add_to_cart",
+            "preview_order"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 19
+        },
+        {
+          "text": "How much is my cart total?",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "en",
+          "reply": "Your cart contains 1 × Medu Vada, 1 × Masala Dosa (Large) from Sweet Corner 85. ₹613 total · estimated 27 min.",
+          "cart": [
+            {
+              "name": "Medu Vada",
+              "quantity": 1
+            },
+            {
+              "name": "Masala Dosa (Large)",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "tools": [
+            "view_cart"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 5
+        },
+        {
+          "text": "yes",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "en",
+          "reply": "First, review this cart. 1 × Medu Vada, 1 × Masala Dosa (Large) from Sweet Corner 85. ₹613 total · estimated 27 min. Does that sound good? Say “yes” and I’ll place it.",
+          "cart": [
+            {
+              "name": "Medu Vada",
+              "quantity": 1
+            },
+            {
+              "name": "Masala Dosa (Large)",
+              "quantity": 1
+            }
+          ],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "preview_order"
+          ],
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 5
+        },
+        {
+          "text": "yes",
+          "passed": true,
+          "profile_violations": 0,
+          "status": 200,
+          "language": "en",
+          "reply": "All done! Your order is confirmed. I’ll keep you posted on its progress here. Order ID: 96222b68-2678-4e51-be02-b0a35fe6a83e.",
+          "cart": [],
+          "options": [],
+          "tools": [
+            "view_cart",
+            "place_order",
+            "view_cart"
+          ],
+          "order": "PLACED",
+          "model_calls": 0,
+          "model_error": false,
+          "latency_ms": 4
+        }
+      ]
+    }
+  ]
+}

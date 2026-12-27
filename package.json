@@ -1,0 +1,37 @@
+{
+  "name": "twiggy",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "eval": "node scripts/eval.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "eval:conversations": "node scripts/eval-conversations.mjs",
+    "eval:audit": "node scripts/audit-dialogue.mjs --strict",
+    "eval:phase5": "node scripts/eval-phase5.mjs",
+    "eval:voice": "node scripts/eval-voice.mjs",
+    "eval:checkout": "node scripts/eval.mjs --checkout",
+    "eval:handling": "node scripts/eval-handling.mjs",
+    "eval:voice:multilingual": "node scripts/eval-voice-multilingual.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "hono": "^5.0.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.1.2"
+  }
+}

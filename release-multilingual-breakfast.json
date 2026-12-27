@@ -1,0 +1,42 @@
+{
+  "status": "deployed-verified",
+  "base_worker_sha256": "2e33fa11ad3686285d6f5202f299b223f2e143fc1401348fe844a0835d1035de",
+  "worker_sha256": "26c525f756dff575e859dae6677187511f6bab9742d06ba8aaa3a2c482929706",
+  "html_sha256": "ef14718443f7ec046f4aacb464680c693e2db3fbf76252494dae337504f188eb",
+  "tests": {
+    "passed": 92,
+    "failed": 0
+  },
+  "typecheck": "pass",
+  "build": "pass",
+  "local_evals": {
+    "sample_intents": {
+      "passed": 35,
+      "total": 40,
+      "violations": 0
+    },
+    "dialogue": {
+      "passed": 46,
+      "total": 46
+    },
+    "multilingual": {
+      "passed": 77,
+      "total": 77
+    },
+    "conversations": {
+      "passed": 12,
+      "total": 12
+    }
+  },
+  "production_url": "https://twiggy-genie-open-2026.amithbaijuedakkalathur.workers.dev/",
+  "version_id": "859b0ab2-7bf6-4617-8c83-eb6a06097f7d",
+  "deployment_id": "c97c3e22-aaea-4475-a0ec-8f2fc9908d60",
+  "traffic_percent": 100,
+  "live_checks": {
+    "homepage_sha256": "pass",
+    "all_five_languages": "pass",
+    "hindi_malayalam_unavailable_pair": "pass",
+    "authenticated_mcp_sdk": "pass",
+    "database_ai_bindings_preserved": true
+  }
+}

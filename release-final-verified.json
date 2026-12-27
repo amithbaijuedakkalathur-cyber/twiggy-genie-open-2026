@@ -1,0 +1,68 @@
+{
+  "release_date": "2026-12-27",
+  "cloudflare": {
+    "worker": "twiggy-genie-open-2026",
+    "url": "https://twiggy-genie-open-2026.amithbaijuedakkalathur.workers.dev/",
+    "version_id": "87fd562c-03ed-4d86-ab93-96630c38442a",
+    "deployment_id": "2e265b7c-90fc-4157-b6ca-09c7aed25978",
+    "traffic_percentage": 100,
+    "worker_sha256": "000b112f722b8622a4b4272f43927593899567fb8fcbf170cee8c74c60670e2e",
+    "html_sha256": "862427b7314e51c8ab490ed36c3af5a4324c789841e914d9e4512fe7ad456f64",
+    "served_html_matches_build": true,
+    "health": {
+      "ok": true,
+      "restaurants": 120,
+      "dishes": 3000
+    }
+  },
+  "checks": {
+    "typecheck": "passed",
+    "build": "passed",
+    "automated_tests": {
+      "passed": 108,
+      "failed": 0
+    },
+    "original_intent_rubric": {
+      "passed": 35,
+      "total": 40
+    },
+    "supplemental_correct_handling": {
+      "passed": 40,
+      "total": 40,
+      "not_official_score": true
+    },
+    "constraint_violations": 0,
+    "eligible_checkout_journeys": {
+      "passed": 17,
+      "total": 17
+    },
+    "live_recovery_journeys": {
+      "passed": 5,
+      "total": 5
+    },
+    "live_localized_recovery_checks": {
+      "passed": 4,
+      "total": 4
+    },
+    "live_release_smoke": "passed",
+    "live_official_mcp_sdk": "passed",
+    "synthetic_live_voice": {
+      "meaning_preserved": 1,
+      "total": 5,
+      "no_commerce_mutation": 5,
+      "fidelity_target_met": false
+    },
+    "human_device_and_microphone_verification": "pending",
+    "dataset_unchanged": true
+  },
+  "reports": [
+    "eval-handling.json",
+    "eval-handling-model.json",
+    "eval-final-checkout.json",
+    "eval-final-checkout-model.json",
+    "final-recovery-live-report.json",
+    "eval-voice-multilingual-final.json",
+    "final-live-voice-report.json",
+    "HUMAN_VERIFICATION.md"
+  ]
+}
